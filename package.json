@@ -6,10 +6,23 @@
     "lib": "lib"
   },
   "scripts": {},
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "silay",
+    "nodejs",
+    "express",
+    "framework",
+    "core"
+  ],
+  "author": "Mehti Dehghan",
   "license": "ISC",
-  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MahdiDehghan369/silayCore.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MahdiDehghan369/silayCore/issues"
+  },
+  "homepage": "https://github.com/MahdiDehghan369/silayCore#readme",
   "dependencies": {
     "cookie-parser": "^1.4.7",
     "express": "^5.2.1"
